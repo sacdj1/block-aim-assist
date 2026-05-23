@@ -1,0 +1,22 @@
+{
+    "schemaVersion": 1,
+    "id": "block-aim-assist",
+    "version": "1.0.0",
+    "name": "Block Aim Assist",
+    "description": "Smooth aim assist for mining and building.",
+    "authors": ["sacdj"],
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "com.example.aimassist.AimAssistClient"
+        ],
+        "modmenu": [
+            "com.example.aimassist.ModMenuApiImpl"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.14",
+        "fabric-api": "*",
+        "minecraft": "~1.21.11"
+    }
+}
